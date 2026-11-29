@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f7">
+  <title>Rehab Gerak — Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#" aria-label="Rehab Gerak"><span class="brand-mark">R</span><span>rehab<span class="brand-light">gerak</span></span></a><span class="demo-tag">PROTOTIPE</span></header>
+    <section class="intro"><p class="eyebrow">LATIHAN TERPANDU</p><h1>Gerak lebih terukur,<br><span>latihan lebih terarah.</span></h1><p>Kerangka seluruh tubuh dipantau otomatis, dengan sudut gerakan lengan dan lutut.</p></section>
+    <section class="workspace">
+      <div class="camera-card">
+        <div class="camera-head"><div><strong>Kamera latihan</strong><small id="status">Siap memulai</small></div><span class="live-dot" id="liveDot"></span></div>
+        <div class="camera-stage" id="cameraStage"><video id="video" playsinline muted></video><canvas id="canvas"></canvas><div class="placeholder" id="placeholder"><div class="camera-icon">⌁</div><strong>Kamera belum aktif</strong><span>Letakkan kamera di depan. Pastikan bahu sampai pinggul dan kedua lengan masuk bingkai.</span></div><div class="camera-overlay"><span id="poseBadge">MENUNGGU POSE</span></div></div>
+        <div class="camera-actions"><button class="button primary" id="startBtn">Mulai kamera</button><button class="button secondary" id="stopBtn" disabled>Hentikan</button><span class="camera-hint">Kepala sampai kaki perlu terlihat</span></div>
+      </div>
+      <aside class="metrics">
+        <div class="metric-card angle-card"><div class="metric-label">SUDUT GERAKAN <span class="small-dot"></span></div><div class="side-metric"><span class="side-name"><i class="legend left-legend"></i>Sisi kiri</span><strong>Angkat <span id="liftLeft">—</span><small>°</small></strong><em id="noteLeft">Menunggu kamera</em><small class="secondary-value">Siku <span id="elbowLeft">—</span>° · Lutut <span id="kneeLeft">—</span>°</small></div><div class="side-metric"><span class="side-name"><i class="legend right-legend"></i>Sisi kanan</span><strong>Angkat <span id="liftRight">—</span><small>°</small></strong><em id="noteRight">Menunggu kamera</em><small class="secondary-value">Siku <span id="elbowRight">—</span>° · Lutut <span id="kneeRight">—</span>°</small></div><p class="metric-note">Sudut bahu, siku, dan lutut kiri/kanan dipisahkan.</p></div>
+        <div class="metric-card rep-card"><div class="rep-top"><div class="metric-label">REPETISI PER LENGAN</div><button id="resetBtn" class="reset" type="button">Atur ulang</button></div><div class="rep-side"><span>Lengan kiri</span><strong id="repsLeft">0</strong><small id="stageLeft">Belum mulai</small></div><div class="rep-side"><span>Lengan kanan</span><strong id="repsRight">0</strong><small id="stageRight">Belum mulai</small></div><div class="rep-bottom"><span class="rep-hint">Target latihan ditentukan tenaga medis</span></div></div>
+        <div class="tip-card"><span class="tip-icon">i</span><p><strong>Tips posisi</strong><br>Untuk kerangka seluruh tubuh, letakkan kamera cukup jauh agar kepala sampai kaki masuk bingkai. Gunakan cahaya dari depan.</p></div>
+      </aside>
+    </section>
+    <footer><span>DEMO EDUKASI · BUKAN ALAT DIAGNOSIS</span><span>Gerakan sesuai arahan dokter/fisioterapis.</span></footer>
+  </main>
+</body>
+</html>
